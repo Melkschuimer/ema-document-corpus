@@ -1,0 +1,53 @@
+cff-version: 1.2.0
+message: >-
+  If you use this software, please cite it as below. If you use the corpus,
+  please cite the publication that describes it, listed on the dataset's Zenodo
+  record (https://doi.org/10.5281/zenodo.25385985).
+title: "EMA Document Corpus: pipeline and manuscript code"
+type: software
+version: "2026.09"
+date-released: 2026-12-18
+license: MIT
+repository-code: "https://github.com/Melkschuimer/ema-document-corpus"
+abstract: >-
+  Code for building and updating a multi-level corpus of all publicly hosted
+  English documents on the European Medicines Agency website, for regulatory
+  science NLP, together with the analyses reported in the accompanying
+  publication.
+keywords:
+  - European Medicines Agency
+  - regulatory science
+  - corpus
+  - natural language processing
+  - document conversion
+authors:
+  - family-names: "van der Zee"
+    given-names: "Ivar T."
+    orcid: "https://orcid.org/0000-0003-1149-8177"
+    affiliation: "Utrecht University"
+  - family-names: "Hoek"
+    given-names: "Joyce M."
+    orcid: "https://orcid.org/0000-0003-3003-3199"
+    affiliation: "Utrecht University"
+  - family-names: "Hoekman"
+    given-names: "Jarno"
+    orcid: "https://orcid.org/0000-0002-2817-1229"
+    affiliation: "Utrecht University"
+  - family-names: "De Bruin"
+    given-names: "Marie L."
+    orcid: "https://orcid.org/0000-0001-9197-7068"
+    affiliation: "Utrecht University"
+references:
+  - type: data
+    title: "EMA Document Corpus, version 2026.09"
+    version: "2026.09"
+    doi: "10.5281/zenodo.25385985"
+    authors:
+      - family-names: "van der Zee"
+        given-names: "Ivar T."
+      - family-names: "Hoek"
+        given-names: "Joyce M."
+      - family-names: "Hoekman"
+        given-names: "Jarno"
+      - family-names: "De Bruin"
+        given-names: "Marie L."

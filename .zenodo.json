@@ -1,0 +1,30 @@
+{
+  "title": "EMA Document Corpus: pipeline and manuscript code",
+  "upload_type": "software",
+  "description": "<p>Code for building and updating a multi-level corpus of all publicly hosted English documents on the European Medicines Agency website, for regulatory science NLP, together with the analyses reported in the accompanying publication.</p><p>The corpus itself (version 2026.09) is archived as a separate Zenodo record: <a href=\"https://doi.org/10.5281/zenodo.25385985\">https://doi.org/10.5281/zenodo.25385985</a>.</p>",
+  "version": "2026.09",
+  "license": "MIT",
+  "access_right": "open",
+  "creators": [
+    {"name": "van der Zee, Ivar T.", "affiliation": "Utrecht University", "orcid": "0000-0003-1149-8177"},
+    {"name": "Hoek, Joyce M.", "affiliation": "Utrecht University", "orcid": "0000-0003-3003-3199"},
+    {"name": "Hoekman, Jarno", "affiliation": "Utrecht University", "orcid": "0000-0002-2817-1229"},
+    {"name": "De Bruin, Marie L.", "affiliation": "Utrecht University", "orcid": "0000-0001-9197-7068"}
+  ],
+  "keywords": [
+    "European Medicines Agency",
+    "regulatory science",
+    "corpus",
+    "natural language processing",
+    "document conversion"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "10.5281/zenodo.25385985",
+      "relation": "compiles",
+      "resource_type": "dataset",
+      "scheme": "doi"
+    }
+  ],
+  "notes": "This work is part of the Oncode Accelerator Project, funded by the Dutch National Growth Fund (NGF) under grant number NGFOP2201."
+}

@@ -1,0 +1,406 @@
+{
+  "schema_version": 1,
+  "headers": [
+    "Layer",
+    "Measure",
+    "Count"
+  ],
+  "rows": [
+    {
+      "kind": "data",
+      "cells": [
+        "0",
+        "Catalog rows",
+        "70,636"
+      ]
+    },
+    {
+      "kind": "data",
+      "cells": [
+        "",
+        "↳ Duplicate catalog rows",
+        "1,829"
+      ]
+    },
+    {
+      "kind": "data",
+      "cells": [
+        "",
+        "Catalog documents (unique row hashes)",
+        "68,807"
+      ]
+    },
+    {
+      "kind": "data",
+      "cells": [
+        "",
+        "↳ Unavailable documents",
+        "1"
+      ]
+    },
+    {
+      "kind": "layer_break"
+    },
+    {
+      "kind": "data",
+      "cells": [
+        "1",
+        "Downloaded raw files",
+        "68,806"
+      ]
+    },
+    {
+      "kind": "data",
+      "cells": [
+        "",
+        "↳ Unsupported raw files",
+        "443"
+      ]
+    },
+    {
+      "kind": "data",
+      "cells": [
+        "",
+        "  ↳ 266 .doc, 109 .zip, 57 .xls, 7 .ppt, 1 .png, 1 .xlsm, 1 .json, 1 .jpg",
+        ""
+      ]
+    },
+    {
+      "kind": "spacer"
+    },
+    {
+      "kind": "data",
+      "cells": [
+        "",
+        "Supported raw files",
+        "68,363"
+      ]
+    },
+    {
+      "kind": "data",
+      "cells": [
+        "",
+        "↳ Conversion failures",
+        "17"
+      ]
+    },
+    {
+      "kind": "layer_break"
+    },
+    {
+      "kind": "data",
+      "cells": [
+        "2",
+        "Docling Markdown files",
+        "68,346"
+      ]
+    },
+    {
+      "kind": "data",
+      "cells": [
+        "",
+        "↳ Sectioning failures",
+        "5"
+      ]
+    },
+    {
+      "kind": "layer_break"
+    },
+    {
+      "kind": "data",
+      "cells": [
+        "3",
+        "Sectioned documents",
+        "68,341"
+      ]
+    },
+    {
+      "kind": "spacer"
+    },
+    {
+      "kind": "data",
+      "cells": [
+        "",
+        "Sections evaluated",
+        "2,647,310"
+      ]
+    },
+    {
+      "kind": "data",
+      "cells": [
+        "",
+        "↳ Discarded sections",
+        "1,187,985"
+      ]
+    },
+    {
+      "kind": "data",
+      "cells": [
+        "",
+        "  ↳ too short (<15 words)",
+        "1,044,798"
+      ]
+    },
+    {
+      "kind": "data",
+      "cells": [
+        "",
+        "  ↳ no substantial prose (no block has ≥6 words)",
+        "6,489"
+      ]
+    },
+    {
+      "kind": "data",
+      "cells": [
+        "",
+        "  ↳ too many numbers/symbols (≤80 words; ≥30% digits or /()[])",
+        "27,407"
+      ]
+    },
+    {
+      "kind": "data",
+      "cells": [
+        "",
+        "  ↳ too fragmented (≥6 paragraphs; at least half ≤3 words)",
+        "31,478"
+      ]
+    },
+    {
+      "kind": "data",
+      "cells": [
+        "",
+        "  ↳ not enough verbs (<2% of tokens)",
+        "77,813"
+      ]
+    },
+    {
+      "kind": "spacer"
+    },
+    {
+      "kind": "data",
+      "cells": [
+        "",
+        "Kept sections",
+        "1,459,325"
+      ]
+    },
+    {
+      "kind": "spacer"
+    },
+    {
+      "kind": "data",
+      "cells": [
+        "",
+        "Blocks evaluated",
+        "11,001,235"
+      ]
+    },
+    {
+      "kind": "data",
+      "cells": [
+        "",
+        "↳ Discarded blocks",
+        "4,179,735"
+      ]
+    },
+    {
+      "kind": "data",
+      "cells": [
+        "",
+        "  ↳ block in discarded section (inherits decision)",
+        "2,993,510"
+      ]
+    },
+    {
+      "kind": "data",
+      "cells": [
+        "",
+        "  ↳ image (excluded by type)",
+        "490,732"
+      ]
+    },
+    {
+      "kind": "data",
+      "cells": [
+        "",
+        "  ↳ formula (excluded by type)",
+        "2,806"
+      ]
+    },
+    {
+      "kind": "data",
+      "cells": [
+        "",
+        "  ↳ code fence (excluded by type)",
+        "2,170"
+      ]
+    },
+    {
+      "kind": "data",
+      "cells": [
+        "",
+        "  ↳ only noise (numbers, symbols, or URLs)",
+        "410,875"
+      ]
+    },
+    {
+      "kind": "data",
+      "cells": [
+        "",
+        "  ↳ table: too small (<8 words total)",
+        "38,679"
+      ]
+    },
+    {
+      "kind": "data",
+      "cells": [
+        "",
+        "  ↳ table: no prose cell (no cell with ≥8 words)",
+        "202,930"
+      ]
+    },
+    {
+      "kind": "data",
+      "cells": [
+        "",
+        "  ↳ table: translation (≥50% detectable cells non-English)",
+        "26,494"
+      ]
+    },
+    {
+      "kind": "data",
+      "cells": [
+        "",
+        "  ↳ table: not enough verbs (<2% verbs)",
+        "11,539"
+      ]
+    },
+    {
+      "kind": "spacer"
+    },
+    {
+      "kind": "data",
+      "cells": [
+        "",
+        "Kept blocks",
+        "6,821,500"
+      ]
+    },
+    {
+      "kind": "spacer"
+    },
+    {
+      "kind": "data",
+      "cells": [
+        "",
+        "​Table cells in kept blocks",
+        "6,479,670"
+      ]
+    },
+    {
+      "kind": "data",
+      "cells": [
+        "",
+        "  ↳ kept table cells (non-empty; ≥8 words; no dot leaders;",
+        "765,005"
+      ]
+    },
+    {
+      "kind": "data",
+      "cells": [
+        "",
+        "    <50% digits/symbols; ≥5% verbs; unique within table)",
+        ""
+      ]
+    },
+    {
+      "kind": "layer_break"
+    },
+    {
+      "kind": "data",
+      "cells": [
+        "4",
+        "Sentence Parquet files from kept blocks and cells",
+        "68,341"
+      ]
+    },
+    {
+      "kind": "data",
+      "cells": [
+        "",
+        "  ↳ of which empty (0 kept blocks in document)",
+        "5,918"
+      ]
+    },
+    {
+      "kind": "spacer"
+    },
+    {
+      "kind": "data",
+      "cells": [
+        "",
+        "Total sentence candidates",
+        "12,700,930"
+      ]
+    },
+    {
+      "kind": "data",
+      "cells": [
+        "",
+        "↳ Discarded sentence candidates",
+        "3,392,033"
+      ]
+    },
+    {
+      "kind": "data",
+      "cells": [
+        "",
+        "  ↳ too few letters (<35% ASCII letters)",
+        "454,455"
+      ]
+    },
+    {
+      "kind": "data",
+      "cells": [
+        "",
+        "  ↳ too short (<4 words; despite terminal punctuation)",
+        "191,938"
+      ]
+    },
+    {
+      "kind": "data",
+      "cells": [
+        "",
+        "  ↳ no terminal punctuation (while not a list item)",
+        "2,247,821"
+      ]
+    },
+    {
+      "kind": "data",
+      "cells": [
+        "",
+        "  ↳ list item: too short (<7 words)",
+        "319,705"
+      ]
+    },
+    {
+      "kind": "data",
+      "cells": [
+        "",
+        "  ↳ list item: invalid ending (not a letter)",
+        "178,114"
+      ]
+    },
+    {
+      "kind": "layer_break"
+    },
+    {
+      "kind": "data",
+      "cells": [
+        "4p",
+        "Kept sentence rows",
+        "9,308,897"
+      ]
+    }
+  ]
+}

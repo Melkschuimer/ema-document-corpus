@@ -1,0 +1,96 @@
+{
+  "generated_by": "extract_references.py v0.2.0",
+  "generated_at": "2026-09-28T15:25:29Z",
+  "input_directory": "02_docling_markdown",
+  "catalog": "00_catalog/catalog.jsonl",
+  "catalog_jsonl_sha256": "3fafa2a820be7b347e08fb42ccbfca5b9636a1c4ca27a00c1b8857f723b5b545",
+  "input_documents": 68332,
+  "output_documents": 68332,
+  "span_candidates": 325158,
+  "models": {
+    "span": {
+      "name": "SIRIS-Lab/citation-parser-SPAN",
+      "revision": "162a74aba8c066170b33cba21dee0aa8e987793b"
+    },
+    "type": {
+      "name": "SIRIS-Lab/citation-parser-TYPE",
+      "revision": "3744ac8b45f1575698be64058582222f00d78cfd"
+    }
+  },
+  "precision": "float32",
+  "devices": [
+    "cuda:0",
+    "cuda:1",
+    "cuda:2",
+    "cuda:3"
+  ],
+  "max_chunk_chars": 2000,
+  "oversized_line_overlap_chars": 500,
+  "document_block_size": 100,
+  "span_batch_size": 2,
+  "type_batch_size": 32,
+  "processing_seconds": 7109.8092158490035,
+  "torch_version": "2.12.1",
+  "transformers_version": "5.8.1",
+  "output_sha256": "87d90693b741a5b3f454b695eb1f2794582f3d684c29c33ad2ecb4da6aaa40b7",
+  "max_input_bytes": 4000000,
+  "excluded_input_documents": 14,
+  "excluded_inputs": [
+    {
+      "row_hash": "15244178b53201d1",
+      "bytes": 10807271
+    },
+    {
+      "row_hash": "177802455b63a354",
+      "bytes": 28207272
+    },
+    {
+      "row_hash": "23724d9f88a41afd",
+      "bytes": 20958839
+    },
+    {
+      "row_hash": "4a34faa0aca65f32",
+      "bytes": 305018717
+    },
+    {
+      "row_hash": "634945b5a07187e3",
+      "bytes": 20876814
+    },
+    {
+      "row_hash": "6fbd794065d878f6",
+      "bytes": 9862932
+    },
+    {
+      "row_hash": "8bf7f3a5c1f8b5ee",
+      "bytes": 9523508
+    },
+    {
+      "row_hash": "8daa1d4ef1de90b3",
+      "bytes": 354323709
+    },
+    {
+      "row_hash": "938e740ce2f36c20",
+      "bytes": 4705158
+    },
+    {
+      "row_hash": "9bccaa380840915e",
+      "bytes": 4736648
+    },
+    {
+      "row_hash": "ae38e599bf359d6d",
+      "bytes": 10678162
+    },
+    {
+      "row_hash": "c40a313696e17580",
+      "bytes": 9585137
+    },
+    {
+      "row_hash": "d8dc3a6098e1557a",
+      "bytes": 34743656
+    },
+    {
+      "row_hash": "f940f1215de5be3a",
+      "bytes": 9775575
+    }
+  ]
+}

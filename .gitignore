@@ -1,0 +1,43 @@
+# macOS
+.DS_Store
+
+# Data levels — distributed through Zenodo, not tracked here
+00_catalog/
+01_raw_files/
+02_docling_markdown/
+03_sections/
+03p_clean_markdown/
+04_sentences/
+04p_sentences_packed/
+logs/
+
+# Source catalog fetched by update_dataset.py (the snapshot used for a build is
+# kept inside 00_catalog/)
+documents_all_en_only_en.json
+*.parquet
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# Uncompressed extractor output; the repository tracks reference_spans.jsonl.gz
+manuscript/reference_extraction/reference_spans.jsonl
+
+# Scratch
+tmp/
+
+# Secrets / local config
+.env
+.vscode/
+
+# Local SSH keys (e.g. for rented GPU instances)
+.ssh/
+
+# Per-level license notices and checksum lists unzipped from the Zenodo release
+NOTICE_level-*.txt
+SHA256SUMS_level-*.txt

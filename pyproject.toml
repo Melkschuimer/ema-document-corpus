@@ -1,0 +1,66 @@
+[project]
+name = "ema-document-corpus"
+version = "1.0.0"
+description = "Download and preprocessing pipeline for the EMA document corpus (regulatory-science NLP)"
+readme = "README.md"
+requires-python = ">=3.11"
+
+# Core has no third-party deps by design: pipeline_utils.py is stdlib-only so the
+# all-in-one updater can import it freely. Heavy deps live in the optional groups
+# below, one per stage or use.
+dependencies = []
+
+[project.optional-dependencies]
+# Stage 1 (raw files): cookie-authenticated downloads. Reads the EMA antibot
+# clearance cookie (ema_sg) from the user's real browser so paced downloads pass
+# the 401 challenge gate. rookiepy is a Rust-core reader with prebuilt wheels (no
+# toolchain) that tracks Chrome's App-Bound Encryption — robust across the
+# browsers/OSes public users run.
+cookies = ["rookiepy"]
+
+# Stage 2 (Docling Markdown): PDF/Office -> Markdown.
+docling = [
+    "docling>=2.105.0",
+    "pypdfium2>=5.10.1",
+]
+
+# Stage 3 (sections): the linguistic decision layer. Also needs the spaCy model
+# en_core_web_sm, which is not a pip dep — install it separately with
+#   python -m spacy download en_core_web_sm
+# (click is a spaCy runtime import — `import spacy` pulls in spacy.cli.info — but
+# isn't always resolved transitively, so it's pinned explicitly here.)
+sections = ["spacy", "langdetect", "tqdm", "click"]
+
+# Stage 4 (sentences): the sentence-grain parquet. Reuses the sections stage's
+# spaCy/langdetect with senter enabled; pyarrow writes the parquet with explicit
+# dictionary encoding (cheap repeated metadata vs. the expensive inlined
+# prev/next text).
+sentences = ["pyarrow"]
+
+# Manuscript analysis/figure notebooks and their runtime. Supplementary materials
+# 2 and 3 are rendered to PDF with a local Chrome/Chromium install.
+figures = [
+    "duckdb",
+    "jupyter",
+    "markdown",
+    "matplotlib",
+    "openpyxl",
+    "pandas",
+    "pyarrow",
+    "python-docx",
+    "tqdm",
+]
+
+# manuscript/extract_references.py: reference-span extraction with the
+# pretrained References Tractor models.
+references = ["huggingface_hub", "torch", "tqdm", "transformers"]
+
+dev = ["ruff"]
+
+[tool.uv]
+# Script collection, not an installable package: manage the venv and deps, but
+# don't try to build/install this project itself.
+package = false
+
+[tool.ruff]
+target-version = "py311"
